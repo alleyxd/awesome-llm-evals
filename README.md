@@ -71,6 +71,7 @@ Treat prompts and LLM features like code: test cases, assertions, CI.
 - [AutoEvals](https://github.com/braintrustdata/autoevals) - Small library of scoring functions (LLM-graded, heuristic and statistical) you can drop into any test.
 - [Hugging Face Evaluate](https://github.com/huggingface/evaluate) - Standard metric implementations (BLEU, ROUGE, exact match and many more) with one API.
 - [Scorio](https://github.com/mohsenhariri/scorio) - Scores recorded outcomes from repeated LLM trials, with Bayesian performance estimates, uncertainty, and weighted rubrics.
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic checks of recorded agent traces, A2A AgentCards and MCP tool lists, with 165 tests and CI reports.
 
 ## RAG evaluation
 
