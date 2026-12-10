@@ -68,6 +68,7 @@ Treat prompts and LLM features like code: test cases, assertions, CI.
 - [skill-up](https://github.com/alibaba/skill-up) - Alibaba's CLI for evaluating Agent Skills, agents and their workspaces from YAML cases, with runs compared with and without a Skill, locally or in CI.
 - [Eval Skills](https://github.com/ai-evals-course/evals-skills) - Agent skills from the AI Evals course team that walk a coding agent through auditing an eval pipeline, finding error patterns in traces and building product-specific evals.
 - [Giskard](https://github.com/Giskard-AI/giskard-oss) - Automatic scans of LLM agents for hallucination, prompt injection and harmful output, plus test suites.
+- [LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery) - Local, MIT-licensed Deno CLI that grades an agent's recorded transcripts on 18 behavior tests with a judge model you choose (Ollama needs no key). Tests the samples cannot evidence are reported NOT TESTED and left out of the grade; failing tests get a fix section.
 - [AutoEvals](https://github.com/braintrustdata/autoevals) - Small library of scoring functions (LLM-graded, heuristic and statistical) you can drop into any test.
 - [Hugging Face Evaluate](https://github.com/huggingface/evaluate) - Standard metric implementations (BLEU, ROUGE, exact match and many more) with one API.
 - [Scorio](https://github.com/mohsenhariri/scorio) - Scores recorded outcomes from repeated LLM trials, with Bayesian performance estimates, uncertainty, and weighted rubrics.
