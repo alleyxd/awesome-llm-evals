@@ -72,6 +72,8 @@ Treat prompts and LLM features like code: test cases, assertions, CI.
 - [Hugging Face Evaluate](https://github.com/huggingface/evaluate) - Standard metric implementations (BLEU, ROUGE, exact match and many more) with one API.
 - [Scorio](https://github.com/mohsenhariri/scorio) - Scores recorded outcomes from repeated LLM trials, with Bayesian performance estimates, uncertainty, and weighted rubrics.
 
+- [ShardEval](https://github.com/aniketatgithub/shardeval) - Shards your existing eval tasks into multi-turn conversations and runs FULL vs CONCAT vs SHARDED with the same scorer, reporting the accuracy drop, unreliability and premature-commit rate, with a `--max-drop` CI gate.
+
 ## RAG evaluation
 
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Metrics for retrieval and generation such as context precision, recall and faithfulness, plus synthetic test set generation. Good default.
