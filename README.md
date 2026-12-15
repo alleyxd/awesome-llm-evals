@@ -93,6 +93,7 @@ Using a model to grade outputs. Validate the judge against human labels on a sam
 - [AlpacaEval](https://github.com/tatsu-lab/alpaca_eval) - Automatic pairwise evaluator for instruction following, with length-controlled win rates.
 - [Arena-Hard-Auto](https://github.com/lmarena/arena-hard-auto) - Hard prompts from Chatbot Arena graded by a strong judge, built to track human preference rankings.
 - [FastChat](https://github.com/lm-sys/FastChat) - Home of MT-Bench, the multi-turn benchmark graded by an LLM judge.
+- [conformal-gate](https://github.com/aniketatgithub/conformal-gate) - Emit/abstain gate for judge verdicts and LLM answers, calibrated by split conformal prediction at a chosen alpha; reports coverage and selective vs marginal error, with a distribution-shift warning.
 
 ## Red teaming and safety
 
