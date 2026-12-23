@@ -64,6 +64,7 @@ Treat prompts and LLM features like code: test cases, assertions, CI.
 
 - [promptfoo](https://github.com/promptfoo/promptfoo) - Declarative test cases for prompts, models, RAG and agents, run from the CLI or CI, with red teaming built in. Good default.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Pytest-style unit tests for LLM apps with ready-made metrics for relevance, faithfulness, hallucination and more.
+- [Agent VCR](https://github.com/ajayvnkt/agent-vcr) - Run offline regression tests on saved agent tool calls to catch skipped checks, incorrect arguments, and duplicate actions.
 - [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) - NVIDIA's tool for checking agent skills (the Agent Skills format) and measuring how much each one actually changes an agent's results, by comparing runs with and without it.
 - [skill-up](https://github.com/alibaba/skill-up) - Alibaba's CLI for evaluating Agent Skills, agents and their workspaces from YAML cases, with runs compared with and without a Skill, locally or in CI.
 - [Eval Skills](https://github.com/ai-evals-course/evals-skills) - Agent skills from the AI Evals course team that walk a coding agent through auditing an eval pipeline, finding error patterns in traces and building product-specific evals.
