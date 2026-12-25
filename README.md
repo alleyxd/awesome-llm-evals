@@ -84,6 +84,7 @@ See what your application actually did, then score real traffic.
 - [Langfuse](https://github.com/langfuse/langfuse) - Tracing, prompt management, datasets and evaluations, self-hostable. Good default.
 - [Phoenix](https://github.com/Arize-ai/phoenix) - OpenTelemetry-based tracing and evaluation that runs locally in a notebook or as a server.
 - [Opik](https://github.com/comet-ml/opik) - Tracing, automated evaluation and production monitoring for LLM apps, RAG and agents.
+- [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) - Records a prompt and reply, optional usage and context, and returns signal values and an observation ID through the NeoMundi API.
 
 ## LLM as a judge
 
